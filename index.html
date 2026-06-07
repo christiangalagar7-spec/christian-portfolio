@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Christian Galagar | BSIS Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  >
+</head>
+<body>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Background Effects -->
+  <div class="bg-effects">
+    <div class="blob blob-one"></div>
+    <div class="blob blob-two"></div>
+    <div class="blob blob-three"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav">
+      <a href="#home" class="logo">Christian<span>.</span></a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <p class="eyebrow">BS Information System Student</p>
+
+        <h1>
+          Hi, I’m <span>Christian Galagar</span>
+        </h1>
+
+        <p class="hero-description">
+          A second-year Bachelor of Science in Information System student at
+          Davao del Norte State College under the Institute of Computing.
+          This online portfolio showcases my academic achievements, system
+          development project, certification, and research presentation experience.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#achievements" class="btn btn-primary">Explore Achievements</a>
+          <a href="#projects" class="btn btn-outline">View Projects</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-card tilt-card">
+            <h3>2nd</h3>
+            <p>Year Student</p>
+          </div>
+
+          <div class="stat-card tilt-card">
+            <h3>BSIS</h3>
+            <p>Program</p>
+          </div>
+
+          <div class="stat-card tilt-card">
+            <h3>IC</h3>
+            <p>Institute</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="profile-card tilt-card">
+          <div class="profile-glow"></div>
+          <img src="assets/profile.jfif" alt="Christian Galagar profile photo">
+        </div>
+
+        <div class="floating-card floating-one">
+          <span>💻</span>
+          <p>System Development</p>
+        </div>
+
+        <div class="floating-card floating-two">
+          <span>🏆</span>
+          <p>Achievements</p>
+        </div>
+
+        <div class="floating-card floating-three">
+          <span>🌐</span>
+          <p>Networking</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="section-header reveal">
+        <p class="eyebrow">Get to know me</p>
+        <h2>About Me</h2>
+        <p>
+          I am an Information System student who is passionate about technology,
+          system development, research, documentation, and digital solutions.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <article class="info-card tilt-card reveal">
+          <div class="icon">🎓</div>
+          <h3>Education</h3>
+          <p>
+            Bachelor of Science in Information System at Davao del Norte State
+            College under the Institute of Computing.
+          </p>
+        </article>
+
+        <article class="info-card tilt-card reveal">
+          <div class="icon">🚀</div>
+          <h3>Goal</h3>
+          <p>
+            To continue developing my technical, communication, and
+            problem-solving skills through academic projects and real-world systems.
+          </p>
+        </article>
+
+        <article class="info-card tilt-card reveal">
+          <div class="icon">🧠</div>
+          <h3>Interests</h3>
+          <p>
+            System development, database concepts, networking, research presentation,
+            documentation, and creating useful digital solutions.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section" id="achievements">
+      <div class="section-header reveal">
+        <p class="eyebrow">My journey</p>
+        <h2>Achievements</h2>
+        <p>
+          These achievements represent my growth as an Information System student,
+          including system development, networking certification, and academic
+          research presentation experience.
+        </p>
+      </div>
+
+      <div class="filter-tabs reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="project">Projects</button>
+        <button class="filter-btn" data-filter="certificate">Certificates</button>
+        <button class="filter-btn" data-filter="academic">Academic</button>
+      </div>
+
+      <div class="achievement-grid" id="achievementGrid"></div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="section-header reveal">
+        <p class="eyebrow">Featured work</p>
+        <h2>Projects</h2>
+        <p>
+          These are selected academic and system-related outputs from my BSIS journey.
+        </p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card tilt-card reveal">
+          <div class="project-number">01</div>
+          <h3>Panabo Environmental Complaint Tracking System</h3>
+          <p>
+            A digital system developed to support the documentation and tracking
+            of environmental complaints in the City of Panabo. It helps organize
+            complaint records, manage user access, and improve monitoring.
+          </p>
+
+          <div class="tags">
+            <span>System Development</span>
+            <span>Tracking System</span>
+            <span>Documentation</span>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card reveal">
+          <div class="project-number">02</div>
+          <h3>Personal Portfolio Website</h3>
+          <p>
+            A responsive online portfolio built using HTML, CSS, and JavaScript
+            to present my profile, achievements, certificates, and projects.
+          </p>
+
+          <div class="tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card reveal">
+          <div class="project-number">03</div>
+          <h3>Research Presentation</h3>
+          <p>
+            Presented a quantitative research study about the correlation between
+            ICT skill proficiency and work readiness among BSIS fourth-year students.
+          </p>
+
+          <div class="tags">
+            <span>Research</span>
+            <span>Presentation</span>
+            <span>Quantitative Methods</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Achievement Modal -->
+  <div class="modal" id="achievementModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Christian Galagar. All Rights Reserved.</p>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
